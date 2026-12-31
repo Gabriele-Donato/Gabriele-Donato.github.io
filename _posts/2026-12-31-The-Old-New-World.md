@@ -23,7 +23,7 @@ As I moved from rejecting this technology to embracing it with enthusiasm, my wo
 
 The hardest part was accepting that I had no clear answer to what the developer's place should be in this new world, or to what writing good code even means today.
 
-Then my worries sharpened again, just as LLMs were promising to push my limits further and further, helping me organise my life and supporting me in my projects. I began to feel, in a concrete way, the risk that comes with closed models produced by a single country. Claude would not allow me to proceed when I tried to better understand the architecture of my own old Android phone in order to repurpose it. And stories of this kind have become quite widespread.
+Then my worries sharpened again, just as LLMs were promising to push my limits further and further, helping me organise my life and supporting me in my projects. I began to feel, in a concrete way, the risk that comes with closed models produced by a single country. Claude would not allow me to proceed when I tried to better understand the architecture of my own old Android phone in order to repurpose it. And stories of this kind have become quite widespread [\[1\]](#ref-1).
 
 ## The New Old World
 
@@ -41,11 +41,12 @@ During this year, I have had the chance to take some time to work through SICP a
 >
 > Well, what do I mean by the essence of computer science? What do I mean by the essence of geometry? See, it's certainly true that these Egyptians went off and used surveying instruments, but when we look back on them after a couple of thousand years, we say, gee, what they were doing, the important stuff they were doing, was to begin to formalize notions about space and time, to start a way of talking about mathematical truths formally. That led to the axiomatic method. That led to sort of all of modern mathematics, figuring out a way to talk precisely about so-called declarative knowledge, what is true.
 >
-> Well, similarly, I think in the future people will look back and say, yes, those primitives in the 20th century were fiddling around with these gadgets called computers, but really what they were doing is starting to learn how to formalize intuitions about process, how to do things, starting to develop a way to talk precisely about how-to knowledge, as opposed to geometry that talks about what is true. [\[1\]](#ref-1)
+> Well, similarly, I think in the future people will look back and say, yes, those primitives in the 20th century were fiddling around with these gadgets called computers, but really what they were doing is starting to learn how to formalize intuitions about process, how to do things, starting to develop a way to talk precisely about how-to knowledge, as opposed to geometry that talks about what is true. [\[2\]](#ref-2)
 
-Understanding which questions were legitimate to ask in order to advance science was the core endeavour and highest result of the Age of Reason. Maybe another, similar age is about to unfold.
+Understanding which questions were legitimate to ask in order to advance science was the core endeavour and highest result of the Age of Reason [\[3\]](#ref-3). Maybe another, similar age is about to unfold.
 
 ## References
 
-1. {: #ref-1} Hal Abelson, [Lecture 1A: Overview and Introduction to Lisp](https://www.youtube.com/watch?v=-J_xL4IGhJA), MIT 6.001 *Structure and Interpretation of Computer Programs*, 1986. The lectures by Abelson and Gerald Jay Sussman are shared under a [Creative Commons Attribution-ShareAlike licence](https://groups.csail.mit.edu/mac/classes/6.001/abelson-sussman-lectures/).
-2. {: #ref-2} Armin Ronacher, [Endings and Beginnings](https://lucumr.pocoo.org/2026/12/27/endings-and-beginnings/), 27 December 2026. Not quoted above, but an article I enjoyed on the same theme.
+1. {: #ref-1} Armin Ronacher, [Endings and Beginnings](https://lucumr.pocoo.org/2026/12/27/endings-and-beginnings/), 27 December 2026. On private corporations deciding who gets access to AI, and the case for open-weight models.
+2. {: #ref-2} Hal Abelson, [Lecture 1A: Overview and Introduction to Lisp](https://www.youtube.com/watch?v=-J_xL4IGhJA), MIT 6.001 *Structure and Interpretation of Computer Programs*, 1986. The lectures by Abelson and Gerald Jay Sussman are shared under a [Creative Commons Attribution-ShareAlike licence](https://groups.csail.mit.edu/mac/classes/6.001/abelson-sussman-lectures/).
+3. {: #ref-3} Immanuel Kant, [The Critique of Pure Reason](https://www.gutenberg.org/ebooks/4280), 1781, translated by J. M. D. Meiklejohn, Project Gutenberg. See the Introduction to the Transcendental Logic, "Of the Division of General Logic into Analytic and Dialectic", on knowing which questions we may reasonably ask.
