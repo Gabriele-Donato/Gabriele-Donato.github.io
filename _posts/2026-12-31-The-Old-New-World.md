@@ -19,7 +19,7 @@ That's why I archived my old posts. I felt they no longer spoke the language of 
 
 My 2026 was a year of strong, conflicting feelings about this technology. On one side, there was excitement: for the results LLMs are proving capable of in so many fields, from a [proof of the Riemann hypothesis](https://alpo.ge/remark.pdf), to [new](https://www.anthropic.com/research/discovering-cryptographic-weaknesses) [weaknesses](https://openai.com/index/joint-statement-recent-advances-cryptography/) found in cryptography, to [candidate discoveries in biology](https://www.anthropic.com/conjectures); and for the purpose and sheer scale of the endeavour: humanity's forbidden dream of compressing all knowledge into a single point. On the other, there was worry about the inevitable changes to the job market, especially in the field I work in.
 
-As I moved from rejecting this technology to embracing it with enthusiasm, my worries changed, shifted, morphed and matured too. The more I embraced AI, the less importance I gave to the classic way of writing code. The birth of [entire programming languages](https://blood-lang.org/) that don't expect a human user clearly shows that we are on the threshold of an epochal change.
+As I moved from rejecting this technology to embracing it with enthusiasm, my worries changed, shifted, morphed and matured too. The more I embraced AI, the less importance I gave to the classic way of writing code. The birth of [entire programming languages](https://blood-lang.org/) designed with AI agents in mind clearly shows that we are on the threshold of an epochal change.
 
 The hardest part was accepting that I had no clear answer to what the developer's place should be in this new world, or to what writing good code even means today.
 
