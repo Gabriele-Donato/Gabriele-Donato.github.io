@@ -46,3 +46,5 @@ During this year, I have had the chance to take some time to work through SICP a
 > Well, similarly, I think in the future people will look back and say, yes, those primitives in the 20th century were fiddling around with these gadgets called computers, but really what they were doing is starting to learn how to formalize intuitions about process, how to do things, starting to develop a way to talk precisely about how-to knowledge, as opposed to geometry that talks about what is true.
 
 Hal Abelson, [Lecture 1A: Overview and Introduction to Lisp](https://www.youtube.com/watch?v=-J_xL4IGhJA), MIT 6.001 *Structure and Interpretation of Computer Programs*, 1986. The lectures by Abelson and Gerald Jay Sussman are shared under a [Creative Commons Attribution-ShareAlike licence](https://groups.csail.mit.edu/mac/classes/6.001/abelson-sussman-lectures/).
+
+Understanding which questions were legitimate to ask in order to advance science was the core endeavour and highest result of the Age of Reason. Maybe another, similar age is about to unfold.
