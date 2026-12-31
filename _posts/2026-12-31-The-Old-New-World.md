@@ -33,8 +33,6 @@ In particular, I've learned not to feel guilty about not knowing every single li
 
 Shifting perspective, I've also started to find an answer to the question of where software and data engineering belong in the world of the future. I've understood that going back to basics is essential if we want to ask the right questions, now that getting answers is no longer the problem.
 
-Understanding which questions were legitimate to ask in order to advance science was the core endeavour and highest result of the Age of Reason. Maybe another, similar age is about to unfold.
-
 During this year, I have had the chance to take some time to work through SICP and write down my solutions on paper. To take time, a lot of it, to learn the syntax of a useless programming language. I did it because of a thought that sounded incredibly relevant today:
 
 > Computer science is a terrible name for this business. [...] So it's not a science. It's also not really very much about computers. And it's not about computers in the same sense that physics is not really about particle accelerators, and biology is not really about microscopes and petri dishes. And it's not about computers in the same sense that geometry is not really about using surveying instruments. [...] Geometry originally meant measuring the Earth or surveying. And the reason for that was that, thousands of years ago, the Egyptian priesthood developed the rudiments of geometry in order to figure out how to restore the boundaries of fields that were destroyed in the annual flooding of the Nile. And to the Egyptians who did that, geometry really was the use of surveying instruments.
@@ -43,8 +41,11 @@ During this year, I have had the chance to take some time to work through SICP a
 >
 > Well, what do I mean by the essence of computer science? What do I mean by the essence of geometry? See, it's certainly true that these Egyptians went off and used surveying instruments, but when we look back on them after a couple of thousand years, we say, gee, what they were doing, the important stuff they were doing, was to begin to formalize notions about space and time, to start a way of talking about mathematical truths formally. That led to the axiomatic method. That led to sort of all of modern mathematics, figuring out a way to talk precisely about so-called declarative knowledge, what is true.
 >
-> Well, similarly, I think in the future people will look back and say, yes, those primitives in the 20th century were fiddling around with these gadgets called computers, but really what they were doing is starting to learn how to formalize intuitions about process, how to do things, starting to develop a way to talk precisely about how-to knowledge, as opposed to geometry that talks about what is true.
-
-Hal Abelson, [Lecture 1A: Overview and Introduction to Lisp](https://www.youtube.com/watch?v=-J_xL4IGhJA), MIT 6.001 *Structure and Interpretation of Computer Programs*, 1986. The lectures by Abelson and Gerald Jay Sussman are shared under a [Creative Commons Attribution-ShareAlike licence](https://groups.csail.mit.edu/mac/classes/6.001/abelson-sussman-lectures/).
+> Well, similarly, I think in the future people will look back and say, yes, those primitives in the 20th century were fiddling around with these gadgets called computers, but really what they were doing is starting to learn how to formalize intuitions about process, how to do things, starting to develop a way to talk precisely about how-to knowledge, as opposed to geometry that talks about what is true. [\[1\]](#ref-1)
 
 Understanding which questions were legitimate to ask in order to advance science was the core endeavour and highest result of the Age of Reason. Maybe another, similar age is about to unfold.
+
+## References
+
+1. {: #ref-1} Hal Abelson, [Lecture 1A: Overview and Introduction to Lisp](https://www.youtube.com/watch?v=-J_xL4IGhJA), MIT 6.001 *Structure and Interpretation of Computer Programs*, 1986. The lectures by Abelson and Gerald Jay Sussman are shared under a [Creative Commons Attribution-ShareAlike licence](https://groups.csail.mit.edu/mac/classes/6.001/abelson-sussman-lectures/).
+2. {: #ref-2} Armin Ronacher, [Endings and Beginnings](https://lucumr.pocoo.org/2026/12/27/endings-and-beginnings/), 27 December 2026. Not quoted above, but an article I enjoyed on the same theme.
