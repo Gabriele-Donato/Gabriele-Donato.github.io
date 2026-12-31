@@ -5,7 +5,7 @@ permalink: /about/
 image: /assets/images/rambosson.jpg
 ---
 
-<h3 style='align:center'> The Author </h3>
+
 {{ site.about_me}}
 
 Favourite quote of the moment:
